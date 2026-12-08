@@ -14,3 +14,13 @@ const processInput = (value: string | number | boolean): string | number => {
         return value ? "Active" : "Inactive";
     }
 }; 
+
+
+
+type Coordinate = readonly [number, number, string];
+
+function formatCoordinate(cord: Coordinate): string {
+    const [latitude, longitude, location] = cord;
+
+    return `Location: ${location} (${latitude}, ${longitude})`;
+}
