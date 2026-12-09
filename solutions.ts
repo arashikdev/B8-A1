@@ -1,10 +1,15 @@
-//problem 1
+
 const multiplyValue = (firstNumber: number, secondNumber: number = 2): number => {
     return firstNumber * secondNumber;
 };
 
 
-//problem 2
+
+
+
+
+
+
 const processInput = (value: string | number | boolean): string | number => {
     if (typeof value === "string") {
         return value.trim().toLowerCase();
@@ -18,7 +23,12 @@ const processInput = (value: string | number | boolean): string | number => {
 }; 
 
 
-//problem 3
+
+
+
+
+
+
 type Coordinate = readonly [number, number, string];
 
 function formatCoordinate(cord: Coordinate): string {
@@ -29,7 +39,13 @@ function formatCoordinate(cord: Coordinate): string {
 
 
 
-//problem 4
+
+
+
+
+
+
+
 function concatenateArrays<T>(...arrays: T[][]): T[] {
   const finalArray: T[] = [];
 
@@ -44,7 +60,11 @@ function concatenateArrays<T>(...arrays: T[][]): T[] {
 
 
 
-//problem 5
+
+
+
+
+
 interface Course {
   title: string;
   students: number;
@@ -76,13 +96,29 @@ const courses: Course[] = [
 console.log(getPopularCourses(courses, 80));
 
 
-//problem 6
+
+
+
+
+
+
+
+
+
 const pluckValues = <T, K extends keyof T>(items: T[], key: K): T[K][] => {
   return items.map((item) => item[key]);
 };
 
 
-//problem 7
+
+
+
+
+
+
+
+
+
 class Employee {
   protected name: string;
   private baseSalary: number;
@@ -111,7 +147,15 @@ class Manager extends Employee {
 }
 
 
-//problem 8
+
+
+
+
+
+
+
+
+
 async function validateAgeAsync(age: number): Promise<string> {
   if (age >= 18) {
     return new Promise((resolve) => {
