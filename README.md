@@ -22,13 +22,7 @@ Throughout this assignment, I have practiced the following TypeScript concepts:
 - Promises and Async/Await
 
 ## Technical Articles
-
 This repository includes two technical articles:
-
-## Technical Articles
-
-## Technical Articles
-
 1. [Generics and Promises in TypeScript](generics_promise.md)
 
 2. [Type Narrowing in TypeScript](typenarrowing.md)
